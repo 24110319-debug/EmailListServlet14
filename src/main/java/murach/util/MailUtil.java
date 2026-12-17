@@ -1,5 +1,7 @@
 package murach.util;
 
+import java.util.Properties;
+
 import jakarta.mail.Authenticator;
 import jakarta.mail.Message;
 import jakarta.mail.MessagingException;
@@ -8,7 +10,6 @@ import jakarta.mail.Session;
 import jakarta.mail.Transport;
 import jakarta.mail.internet.InternetAddress;
 import jakarta.mail.internet.MimeMessage;
-import java.util.Properties;
 
 public class MailUtil {
 
@@ -26,9 +27,6 @@ public class MailUtil {
 
         String username = System.getenv("MAIL_USERNAME");
         String password = System.getenv("MAIL_PASSWORD");
-        if (username == null || username.isBlank() || password == null || password.isBlank()) {
-            throw new MessagingException("MAIL_USERNAME and MAIL_PASSWORD environment variables must be set.");
-        }
 
         Session session = Session.getInstance(props, new Authenticator() {
             @Override

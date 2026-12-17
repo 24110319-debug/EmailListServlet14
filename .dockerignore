@@ -4,3 +4,5 @@ target/
 .smarttomcat/
 .vscode/
 *.iml
+.env
+.env.*

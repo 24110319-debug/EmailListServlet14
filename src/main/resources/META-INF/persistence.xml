@@ -16,8 +16,8 @@
                       value="org.postgresql.Driver"/>
             <property name="jakarta.persistence.jdbc.url"
                       value="jdbc:postgresql://localhost:5432/sqlgateway"/>
-            <property name="jakarta.persistence.jdbc.user" value=""/>
-            <property name="jakarta.persistence.jdbc.password" value=""/>
+            <property name="jakarta.persistence.jdbc.user" value="postgres"/>
+            <property name="jakarta.persistence.jdbc.password" value="12345"/>
 
             <!-- Use update during development so existing data is retained. -->
             <property name="hibernate.hbm2ddl.auto" value="update"/>
